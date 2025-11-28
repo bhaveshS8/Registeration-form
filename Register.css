@@ -1,0 +1,86 @@
+body{
+    background-color: white;
+    color: black;
+}
+section{
+    width:100vw;
+    background-color: rgb(18, 18, 18);
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+}
+p{
+    color: red;
+    font-size: 20px;
+    padding: 0px;
+    margin: 0px;
+}
+
+.container{
+    width: 900px;
+    margin: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    background-color: rgb(9, 10, 10);
+    border-radius: 18px;
+    box-shadow: 0px 0px 8px white;
+}
+
+.inputcontainer{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 4%;
+}
+
+.field{
+    font-size: 23px;
+    color: white;
+    width: 80%;
+    padding: 3% 8.5%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.field label{
+    color: rgb(251, 248, 248);
+    font-size: 23px;
+    margin-bottom: 1.5%;
+    width: 100%;
+    border-radius: 7px;
+}
+.field input{
+    background-color: rgb(57, 57, 57);
+    padding: 1.5%;
+    font-size: 23px;
+    width: 100%;
+    height:35px;
+    border-radius: 7px;
+}
+.field select{
+    background-color: rgb(57, 57, 57);
+    color: rgb(251, 248, 248);
+    padding: 0.7%;
+    font-size: 23px;
+    width: 103%;
+    height:45px;
+    border-radius: 7px;
+}
+
+.btncontainer{
+    margin-top: 5%;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.button{
+    margin-top:4%;
+    font-size: 24px;
+    height: 60px;
+    width: 270px;
+}
